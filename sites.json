@@ -1,0 +1,22 @@
+{
+    "GitHub": {
+        "url": "https://github.com/login",
+        "username": "loharyashica@outlook.com",
+        "password": "Asd@$963",
+        "totp": "Q3UOH24IHBXG6LWJ",
+        "sel_user": "#login_field",
+        "sel_pass": "#password",
+        "sel_btn": "input[name='commit']",
+        "sel_otp": "#app_totp"
+    },
+    "LinkedIn": {
+        "url": "https://www.linkedin.com/login",
+        "username": "yashica-lohar",
+        "password": "Asd@#$456",
+        "totp": "",
+        "sel_user": "#username",
+        "sel_pass": "#password",
+        "sel_btn": "button[type=\"submit\"]",
+        "sel_otp": "#input__email_verification_pin"
+    }
+}
